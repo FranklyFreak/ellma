@@ -1,0 +1,30 @@
+бот
+7936366682:AAHc3wiq4P6u8UTYbpVgZtvCLkzJpU2tw4M
+
+группа
+-4838790534
+
+
+
+
+
+
+
++ whatsapp черезе greenapi
+
+apiUrl	https://1105.api.green-api.com
+mediaUrl	https://1105.api.green-api.com
+idInstance	1105380308
+apiTokenInstance	bef540f17bb64640846cbb86edbd211444e9541b82e7487c85
+Наименование	Instance 1105380308
+Телефон	79246905006
+
+
+
+Chats ID
+		"archive": false,
+		"id": "120363419109964394@g.us",
+		"notSpam": true,
+		"ephemeralExpiration": 0,
+		"ephemeralSettingTimestamp": 0,
+		"name": "Помощь СИО"

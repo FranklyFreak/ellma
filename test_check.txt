@@ -1,0 +1,20 @@
+Date: 2026-05-19 17:14:07
+Files:
+-p
+blocknotes
+ellma1.1.rar
+ellma1.2.1.rar
+ellma1.2.rar
+elma.py
+elma_core.py
+modules
+prompts
+templates
+test_check.txt
+time.txt
+tools
+tools.json
+ver
+workzone
+__pycache__
+для Эльмы.txt
